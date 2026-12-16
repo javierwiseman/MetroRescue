@@ -1,10 +1,3 @@
-// main.cpp - MetroRescue console integration (Cris)
-// Integrates: M1 Registration Queue, M2 Critical Priority Queue,
-//             M3 Team Rotation Circular Queue, M7 Relief Queue.
-// Hooks for M4 (Deque), M5 (Dispatch Recovery Stack), M6 (Undo/Redo) and
-// M8 (Suspended Rescue Stack) are marked with "HOOK" comments for teammates.
-//
-// Build:  g++ -std=c++17 -Wall -Wextra -I include src/main.cpp -o metrorescue
 #include <iostream>
 #include <iomanip>
 #include <sstream>
